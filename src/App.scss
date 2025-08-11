@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Timmana&display=swap');
+@import "./scss/bootstrap";
+@import "./scss/auth";
+@import "./scss/navbar";
+@import "./scss/predictpage";
+@import "./scss/libraries";
+@import "./scss//chat";
+@import './scss/about';
+@import "./scss/dashborad";
+@import "./scss//footer";
+
+
+
+#root{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    flex: 1 0 auto;
+   
+
+}
+// .gravitas-one-regular {
+//     font-family: "Gravitas One", serif;
+//     font-weight: 400;
+//     font-style: normal;
+//   }
+  // .timmana-regular {
+  //   font-family: "Timmana", sans-serif;
+  //   font-weight: 400;
+  //   font-style: normal;
+  // }
+
+
+
+
+  

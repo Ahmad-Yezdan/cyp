@@ -1,0 +1,23 @@
+.navbar {
+    &.bg-primary {
+       background-color: #415a77 !important;
+
+      .nav-link {
+        transition: background-color 0.3s, color 0.3s;
+        color: white;
+  
+        &:hover {
+          background-color: transparent;
+          color: #f0ad4e;
+          font-weight: bold;
+       
+        }
+  
+   
+    
+      }
+    }
+   
+  }
+  
+  

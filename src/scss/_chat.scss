@@ -1,0 +1,25 @@
+.chat {
+
+    .bg-dark{
+        background-color: #415a77 !important;
+    }
+  
+    .chatArea {
+        min-height: calc(73vh - 38px);
+  
+    }
+  
+       .messageStyle {
+        // background: skyblue;
+        background: #415a77;
+        color: #f0ad4e;
+        display: inline-block;
+        padding: 5px 10px;
+        border-radius: 10px;
+        margin: 5px;
+      }
+  
+   
+    
+  }
+  
